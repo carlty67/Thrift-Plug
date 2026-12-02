@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thrift Store Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">Thrift<span>Nest</span></a>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <h1>Pre-loved finds, priced to love.</h1>
+      <p>Clothing, homeware, books and treasures picked with care. Every purchase keeps something good out of landfill and puts it in the hands of someone new.</p>
+      <a class="btn" href="#shop">Browse the shop</a>
+      <a class="btn ghost" href="#visit">Find us</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <h2>Our story</h2>
+        <p class="lead">
+          We started ThriftNest because good things deserve a second life. Our team sorts, cleans and
+          checks every piece that comes through the door, so you can shop with confidence and
+          find something you will actually wear, use or keep.
+        </p>
+        <p class="lead">
+          Edit this paragraph to tell your own story: when you opened, who runs the shop, and what makes it special.
+        </p>
+      </div>
+      <div class="about-card">
+        <h3>Why shop with us</h3>
+        <ul>
+          <li>Fresh stock added every week</li>
+          <li>Everything checked and cleaned before it hits the floor</li>
+          <li>Fair prices, and bundle deals on clothing</li>
+          <li>Donations welcome — ask us at the counter</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="shop">
+    <div class="wrap">
+      <h2>What's in store</h2>
+      <p class="lead">A sample of recent finds. Swap these out with your real stock, or link to your Facebook or Instagram page for the full range.</p>
+
+      <div class="filters" role="group" aria-label="Filter by category">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="clothing">Clothing</button>
+        <button class="filter-btn" data-filter="homeware">Homeware</button>
+        <button class="filter-btn" data-filter="books">Books</button>
+        <button class="filter-btn" data-filter="accessories">Accessories</button>
+      </div>
+
+      <div class="grid" id="product-grid">
+        <article class="item" data-cat="clothing">
+          <div class="swatch" style="background:#7d9b76">Denim jacket</div>
+          <div class="item-body"><small>Clothing · Size M</small><h3>Vintage denim jacket</h3><span class="price">$12</span></div>
+        </article>
+        <article class="item" data-cat="homeware">
+          <div class="swatch" style="background:#c8795a">Ceramic</div>
+          <div class="item-body"><small>Homeware</small><h3>Hand-painted mug set</h3><span class="price">$8</span></div>
+        </article>
+        <article class="item" data-cat="books">
+          <div class="swatch" style="background:#8a6f5a">Paperbacks</div>
+          <div class="item-body"><small>Books</small><h3>Mixed paperback bundle</h3><span class="price">$5</span></div>
+        </article>
+        <article class="item" data-cat="accessories">
+          <div class="swatch" style="background:#5f7384">Leather bag</div>
+          <div class="item-body"><small>Accessories</small><h3>Brown leather handbag</h3><span class="price">$18</span></div>
+        </article>
+        <article class="item" data-cat="clothing">
+          <div class="swatch" style="background:#b39a7a">Knitwear</div>
+          <div class="item-body"><small>Clothing · Size L</small><h3>Cable-knit cardigan</h3><span class="price">$10</span></div>
+        </article>
+        <article class="item" data-cat="homeware">
+          <div class="swatch" style="background:#9aa88a">Vase</div>
+          <div class="item-body"><small>Homeware</small><h3>Retro glass vase</h3><span class="price">$7</span></div>
+        </article>
+      </div>
+      <p class="note">Prices and items above are placeholders.</p>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <div class="wrap">
+      <h2>Visit us</h2>
+      <p class="lead">Drop by, say hello, or get in touch before you come.</p>
+      <div class="visit-grid">
+        <div class="visit-card">
+          <h3>Opening hours</h3>
+          <ul>
+            <li><span>Mon – Fri</span><span>9:00 – 18:00</span></li>
+            <li><span>Saturday</span><span>9:00 – 16:00</span></li>
+            <li><span>Sunday</span><span>Closed</span></li>
+          </ul>
+        </div>
+        <div class="visit-card">
+          <h3>Find the shop</h3>
+          <p>123 Example Street<br>Suburb, City<br>Harare, Zimbabwe</p>
+          <p style="margin-top:.75rem;">Next to the Example Pharmacy, opposite the bus stop.</p>
+        </div>
+        <div class="visit-card">
+          <h3>Get in touch</h3>
+          <p>Phone: <a href="tel:+263000000000">+263 00 000 0000</a></p>
+          <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+          <p>WhatsApp: <a href="https://wa.me/263000000000">+263 00 000 0000</a></p>
+          <p style="margin-top:.75rem;">Facebook: <a href="#">your-page</a> · Instagram: <a href="#">@yourhandle</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 ThriftNest. Pre-loved with love.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
